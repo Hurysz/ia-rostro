@@ -1,0 +1,7 @@
+opencv-python<4.10
+mediapipe
+face-recognition
+streamlit
+pandas
+plotly
+numpy<2.0.0

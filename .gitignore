@@ -1,0 +1,13 @@
+# Ignorar carpeta de librerías (pesa demasiado)
+venv/
+env/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar base de datos local (se crea sola)
+*.db
+
+# Ignorar archivos de sistema
+.DS_Store
